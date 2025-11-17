@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- PERMISOS DE LA APLICACIÓN -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- CONFIGURACIÓN GENERAL DE LA APLICACIÓN -->
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppFitnes">
+
+        <!-- PANTALLA PRINCIPAL (ACTIVITY) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- PANTALLA DE BIENVENIDA (ONBOARDING) -->
+        <activity
+            android:name=".ui.onboarding.OnboardingActivity"
+            android:exported="false" />
+
+        <!-- PANTALLA DE DETALLE DEL EJERCICIO -->
+        <activity
+            android:name=".ui.routine.ExerciseDetailActivity"
+            android:exported="false" />
+
+        <!-- PANTALLA DE LA RUTINA GENERADA -->
+        <activity
+            android:name=".ui.routine.GeneratedRoutineActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

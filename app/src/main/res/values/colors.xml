@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Nueva paleta deportiva -->
+    <color name="dark_grey">#212121</color>
+    <color name="medium_grey">#424242</color>
+    <color name="accent_red">#D32F2F</color>
+    <color name="accent_blue">#1976D2</color>
+    
+</resources>

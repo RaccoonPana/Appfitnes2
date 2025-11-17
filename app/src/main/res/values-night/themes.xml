@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AppFitnes" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Colores primarios -->
+        <item name="colorPrimary">@color/accent_red</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Colores de fondo y superficie -->
+        <item name="android:windowBackground">@color/dark_grey</item>
+        <item name="colorSurface">@color/medium_grey</item>
+
+        <!-- Colores de texto -->
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/white</item>
+    </style>
+
+    <style name="Theme.AppFitnes" parent="Base.Theme.AppFitnes" />
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_main"
+        android:title="Principal" />
+    <item
+        android:id="@+id/navigation_routine"
+        android:title="Rutina" />
+    <item
+        android:id="@+id/navigation_diet"
+        android:title="Dieta" />
+    <item
+        android:id="@+id/navigation_report"
+        android:title="Reporte" />
+    <item
+        android:id="@+id/navigation_settings"
+        android:title="Ajustes" />
+</menu>
